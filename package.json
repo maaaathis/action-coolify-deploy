@@ -4,6 +4,7 @@
 	"author": "maaaathis",
 	"license": "MIT",
 	"description": "Deploy Coolify apps using a GitHub Action",
+	"type": "module",
 	"main": "dist/index.js",
 	"scripts": {
 		"build": "ncc build src/coolify-deploy.ts -o dist",
